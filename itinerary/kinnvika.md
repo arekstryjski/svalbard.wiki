@@ -1,0 +1,1 @@
+# Ny-Alesund, Virgohamna, Kinnvika
