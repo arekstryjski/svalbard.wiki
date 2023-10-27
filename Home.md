@@ -5,8 +5,8 @@ Alternative routs for 15/07 - 29/07 trip
 
 ## Frequently Asked Questions
 
-* [Travel](faq/travel.md)
-* [Cloths and packing](faq/cloths.md)
+* [Travel](faq/travel)
+* [Cloths and packing](cloths)
 * [Before/After Sailing](faq/before-and-after.md)
 * [Living on board](faq/living.md)
 * [Yacht](faq/yacht.md)
