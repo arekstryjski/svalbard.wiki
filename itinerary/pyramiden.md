@@ -131,6 +131,8 @@ _Saturday 27/07/2024_
 **Longyearbyen** :satellite: :swimmer: :bath: :anchor:  
 :walking: 21km ~ 8h
 
+![longyear-up](https://github.com/arekstryjski/svalbard/assets/1238075/45488fe3-3acc-4d81-92da-41fbe3cfd172)
+
 This day, we can spend exploring the surroundings of Longyearbyen. We can hike up the mountain above the town, visiting 
 the satellite antennas installed there. On the way back, we will pass by the Global Seed Vault. 
 We can take a detour and also go for the last swim in the sea at the campsite, where we can also receive a certificate proving we did it.
