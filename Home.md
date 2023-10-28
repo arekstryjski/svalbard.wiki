@@ -3,10 +3,11 @@
 ## 2024 Itinerary
 Routs for **15/07 - 29/07/2024** trip.
 
-When sailing, it is impossible to predict the trip route in detail. This is even truer in the Arctic. It is dependent on 
-several factors like weather, ice conditions, and crew preferences.
-Here I present some alternative routes we may take, but the final decision will be made in Longyearbyen and probably still 
-modified depending on local conditions.
+When sailing, it is impossible to predict the trip route in detail. This is even truer in the Arctic.
+The route is dependent on several factors like weather, ice conditions, and crew preferences.
+Here I present some alternative propositions for routes we may take. They are here just to present possibilities we may have.
+
+The final decision will be made in Longyearbyen and may still be modified depending on local conditions.
 
 * [Pyramiden, Ny-Alesund](pyramiden)
 * [Ny-Alesund, Virgohamna](virgohamna)
