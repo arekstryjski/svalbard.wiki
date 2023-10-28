@@ -1,6 +1,6 @@
 # Pyramiden, Ny-Alesund
 
-:world_map: [map](https://en.mapy.cz/s/bosutafoka)
+:world_map: [See Map](https://en.mapy.cz/s/kekekevazo)
 
 ## Day 1 
 **Monday 15/07/2024**  
