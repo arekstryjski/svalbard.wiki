@@ -1,6 +1,7 @@
 # Pyramiden, Ny-Alesund
 
-:world_map: [See Map](https://en.mapy.cz/s/kekekevazo)
+## :world_map: [See on Map](https://en.mapy.cz/s/jokuheboru) 
+(open by clicking with CTRL pressed)
 
 ## Day 1 
 **Monday 15/07/2024**  
