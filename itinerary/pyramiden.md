@@ -3,23 +3,23 @@
 
 ### Day 1
 
-**Longyearbyen** 
+**Longyearbyen** :flight_arrival: :anchor:
 
-### Day 2 :fire_extinguisher: :shopping_cart: :bathtub:
+### Day 2 
 
-**Pyramiden** 
+**Longyearbyen** :fire_extinguisher: :shopping_cart: :bath:
 
-### Day 3 :canoe: :hut:
+### Day 3 
 
-**Petuniabukta** :canoe: :hut:, **Adolfbukta** :ice_cube:, **Skansbukta** :canoe: :hut:
+**Pyramiden** :steam_locomotive: :anchor:
 
 ### Day 4
 
-:seal:
-
-**Borebukta**
+**Petuniabukta** :canoe: :hut:, **Adolfbukta** :ice_cube:, **Skansbukta** :canoe: :hut: :anchor:
 
 ### Day 5
+
+**Borebukta** :seal: :ice_cube:
 
 ### Day 6
 
@@ -27,43 +27,37 @@
 
 ### Day 7
 
-**Poolepynten**
+**Poolepynten** :canoe: :seal:
 
 ### Day 8
 
-:bath:
-
-**Ny-Alesund**
+**Ny-Alesund** :walking: :steam_locomotive: :satellite: :bath: :anchor: 
 
 ### Day 9
 
-:steam_locomotive:
-
-**Ny-London**
+**Ny-London** :canoe: :steam_locomotive:
 
 ### Day 10
 
-**Krossfjorden** 
-
-:anchor: :walking: :ice_cube:
+**Krossfjorden** :anchor: :walking: :ice_cube:
 
 Anchoring in Möllerhamna. From there we could try to walk to the front of the glacier.
 Alternativlly we can anchor in Signehamna and sail to the front of the glacier.
 
-:compass: [Map](https://toposvalbard.npolar.no/?lat=79.29849&long=11.90468&zoom=7&layer=map){:target="_blank"}
+:world_map: [Map](https://toposvalbard.npolar.no/?lat=79.29849&long=11.90468&zoom=7&layer=map)
 
 ### Day 11
 
-**Ny-Alesund** ???
+:boat:
 
 ### Day 12
 
-**Kaffiøyra**
+**Kaffiøyra** :canoe: :hut:
 
 ### Day 13
 
-**Longyearbyen**
+**Longyearbyen** :walking: :anchor:
 
 ### Day 14
 
-**Longyearbyen**
+**Longyearbyen** :flight_departure:
