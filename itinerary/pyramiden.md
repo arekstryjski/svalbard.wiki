@@ -1,7 +1,10 @@
 # Pyramiden, Ny-Alesund
 
-**:world_map: [See on Map](https://en.mapy.cz/s/jokuheboru)** 
-(open by clicking with CTRL pressed)
+This is our base route. We'll always be in a covered area (within the fjords), and all places we visit are typically ice-free in the summer. 
+There's also relatively minimal sailing, making it the easiest route.
+
+** :world_map: [See on Map](https://en.mapy.cz/s/jokuheboru)**   
+`[to open in new tab click with CTRL pressed]`
 
 ## Day 1 
 _Monday 15/07/2024_  
