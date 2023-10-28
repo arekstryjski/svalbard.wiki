@@ -1,21 +1,21 @@
-# Piramiden, Ny-Alesund
+# Pyramiden, Ny-Alesund
 
 
 ### Day 1
 
-**Longyearbyen**
+**Longyearbyen** 
 
-### Day 2
+### Day 2 :fire_extinguisher: :shopping_cart: :bathtub:
 
-**Pyramiden**
+**Pyramiden** 
 
-### Day 3
+### Day 3 :canoe: :hut:
 
-**Petuniabukta**, **Adolfbukta**, **Skansbukta**
+**Petuniabukta** :canoe: :hut:, **Adolfbukta** :ice_cube:, **Skansbukta** :canoe: :hut:
 
 ### Day 4
 
-:whale: 
+:seal:
 
 **Borebukta**
 

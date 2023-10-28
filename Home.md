@@ -8,7 +8,7 @@ several factors like weather, ice conditions, and crew preferences.
 Here I present some alternative routes we may take, but the final decision will be made in Longyearbyen and probably still 
 modified depending on local conditions.
 
-* [Piramiden, Ny-Alesund](piramiden)
+* [Pyramiden, Ny-Alesund](pyramiden)
 * [Ny-Alesund, Virgohamna](virgohamna)
 * [Ny-Alesund, Virgohamna, Kinnvika](kinnvika)
 * [Bellsund, Hornsund](hornsund)
