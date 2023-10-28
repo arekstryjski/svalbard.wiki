@@ -1,10 +1,10 @@
 # Pyramiden, Ny-Alesund
 
-## :world_map: [See on Map](https://en.mapy.cz/s/jokuheboru) 
+**:world_map: [See on Map](https://en.mapy.cz/s/jokuheboru)** 
 (open by clicking with CTRL pressed)
 
 ## Day 1 
-**Monday 15/07/2024**  
+_Monday 15/07/2024_  
 **Longyearbyen** :flight_arrival: :lotus_position: :anchor:
 
 If you didn't opt to come a few days earlier to Svalbard and acclimatize, this is the last day to come to Longyearbyen.
@@ -13,9 +13,9 @@ to set our intention for the trip.
 Some of us may want to still go to the city at night, while others may choose to rest on the yacht.
 
 ## Day 2
-**Tuesday 16/07/2024**  
+_Tuesday 16/07/2024_  
 **Longyearbyen** :fire_extinguisher: :shopping_cart: :bath:  
-:boat: _32NM ~ 7h_
+:boat: 32NM ~ 7h
 
 We start the day with a safety briefing and learn about the basic equipment on the boat.
 This will also be the last day to do some food and personal shopping. In the afternoon, we will have an early dinner on board
@@ -23,9 +23,9 @@ and prepare for the voyage.
 We will divide ourselves into watches and start our first "night sailing".
 
 ## Day 3
-**Wednesday 17/07/2024**  
+_Wednesday 17/07/2024_  
 **Pyramiden** :hammer_and_pick: :lotus_position: :anchor:  
-:walking: _15km ~ 6h_
+:walking: 15km ~ 6h
 
 We should arrive there early in the morning, which will give us a lot of time to see the sights.
 We may choose to have a guided tour inside the abandoned buildings of the Russian coal town.
@@ -36,12 +36,12 @@ and visit a small hyta next to two small lakes.
 Somewhere on the way, we will have time to sit, reflect, and also share our feelings with others.
 
 ## Day 4
-**Thursday 18/07/2024**  
+_Thursday 18/07/2024_  
 **Petuniabukta** :canoe: :hut:  
-:walking: _3km ~ 1h_
+:walking: 3km ~ 1h  
 **Adolfbukta** :ice_cube: :whale:  
 **Skansbukta** :canoe: :hut: :lotus_position: :anchor:  
-:boat: 26NM ~ 7h_  
+:boat: 26NM ~ 7h  
 
 The next day, we start sailing early in the morning but will anchor later just around the corner in Petuniabukta.
 Here, we will visit one of the smallest scientific stations, which will be our first, and see some older constructions.
@@ -54,64 +54,64 @@ From there, we will sail to Skansbukta with the remains of the old gypsum mine.
 Here, we will be able to relax and share our experiences so far.
 
 ## Day 5
-**Friday 19/07/2024**  
-:boat: _30NM ~ 7h_
+_Friday 19/07/2024_  
+:boat: 30NM ~ 7h  
 **Borebukta** :seal: :ice_cube:  
-:boat: _55NM ~ 14h_
+:boat: 55NM ~ 14h  
 
 Borebukta 16
 
 ## Day 6
-**Saturday 20/07/2024**
-**Poolepynten** :canoe: :seal:
-:walking: _7km ~ 3h_
-:boat: _47NM ~ 11h_
+_Saturday 20/07/2024_  
+**Poolepynten** :canoe: :seal:  
+:walking: 7km ~ 3h  
+:boat: 47NM ~ 11h  
 
 Morning
 
 ## Day 7
-**Sunday 21/07/2024**  
-**Ny-Alesund** :walking: :hammer_and_pick: :satellite: :swimmer: :lotus_position: :bath: :anchor:
-:walking: _10km ~ 4h_
+_Sunday 21/07/2024_  
+**Ny-Alesund** :walking: :hammer_and_pick: :satellite: :swimmer: :lotus_position: :bath: :anchor:  
+:walking: 10km ~ 4h  
 
 arraving at night sleeping
 zwiedzanie
 
 ## Day 8
-**Monday 22/07/2024**    
+_Monday 22/07/2024_    
 **Ny-London** :canoe: :hammer_and_pick:  
-:boat: _2.5NM ~ 0:30h_
-:walking: _3km ~ 2h_
-:boat: _25NM ~ 6h_
+:boat: 2.5NM ~ 0:30h  
+:walking: 3km ~ 2h  
+:boat: 25NM ~ 6h  
 
 ## Day 9
-**Tuesday 23/07/2024**  
-**Krossfjorden** :anchor: :walking: :ice_cube: :lotus_position:
-:walking: _15km ~ 8h_
+_Tuesday 23/07/2024_  
+**Krossfjorden** :anchor: :walking: :ice_cube: :lotus_position:  
+:walking: 15km ~ 8h  
 
 Anchoring in Möllerhamna. From there we could try to walk to the front of the glacier.
 
 ## Day 10
-**Wednesday 24/07/2024**  
+_Wednesday 24/07/2024_  
 
 ## Day 11
-**Thursday 25/07/2024**    
-:boat: _0NM ~ 0h_
+_Thursday 25/07/2024_    
+:boat: 0NM ~ 0h  
 
 ## Day 12
-**Friday 26/07/2024**  
+_Friday 26/07/2024_  
 **Kaffiøyra** :canoe: :hut:  
-:boat: _0NM ~ 0h_
+:boat: 0NM ~ 0h  
 
 ## Day 13
-**Saturday 27/07/2024**  
-**Longyearbyen** :anchor:  
-:boat: _0NM ~ 0h_
+_Saturday 27/07/2024_   
+**Longyearbyen** :anchor:   
+:boat: 0NM ~ 0h  
 
 ## Day 14
-**Sunday 28/07/2024**  
-**Longyearbyen** :walking: :lotus_position: :anchor:
+_Sunday 28/07/2024_   
+**Longyearbyen** :walking: :lotus_position: :anchor:  
 
 ## Day 15
-**Monday 29/07/2024**  
-**Longyearbyen** :broom: :flight_departure:
+_Monday 29/07/2024_  
+**Longyearbyen** :broom: :flight_departure:  
