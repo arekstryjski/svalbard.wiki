@@ -1,6 +1,8 @@
 # Pyramiden, Ny-Alesund
 
+<figure class="video_container">
 <iframe style="border:none" src="https://en.frame.mapy.cz/s/pehejabelo" width="400" height="280" frameborder="0"></iframe>
+</figure>
 
 ## Day 1 
 **Monday 15/07/2024**  
