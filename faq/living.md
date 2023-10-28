@@ -5,3 +5,4 @@ Food
 Sleeping
 Watch system
 Communication
+Electricity
