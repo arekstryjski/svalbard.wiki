@@ -3,7 +3,7 @@
 This is our base route. We'll always be in a covered area (within the fjords), and all places we visit are typically ice-free in the summer. 
 There's also relatively minimal sailing, making it the easiest route.
 
-** :world_map: [See on Map](https://en.mapy.cz/s/jokuheboru)**   
+:compass: **[See on Map](https://en.mapy.cz/s/jokuheboru)**   
 `[to open in new tab click with CTRL pressed]`
 
 ## Day 1 
@@ -74,7 +74,7 @@ Morning
 
 ## Day 7
 _Sunday 21/07/2024_  
-**Ny-Alesund** :walking: :hammer_and_pick: :satellite: :swimmer: :lotus_position: :bath: :anchor:  
+**Ny-Alesund** :hammer_and_pick: :satellite: :swimmer: :lotus_position: :bath: :anchor:  
 :walking: 10km ~ 4h  
 
 arraving at night sleeping
@@ -89,32 +89,63 @@ _Monday 22/07/2024_
 
 ## Day 9
 _Tuesday 23/07/2024_  
-**Krossfjorden** :anchor: :walking: :ice_cube: :lotus_position:  
+**Krossfjorden** :anchor: :ice_cube: :lotus_position:  
 :walking: 15km ~ 8h  
 
-Anchoring in Möllerhamna. From there we could try to walk to the front of the glacier.
+At one of the ends of Krossfjorden, we can anchor in Möllerhamna.
+From there, we can explore the land and try to walk to the front of the glacier.
+Close to the glacier, we will stop for a meditation.
 
 ## Day 10
 _Wednesday 24/07/2024_  
+:boat: 30NM ~ 8h  
+**Raudvika** :canoe:  
+:walking: 9km ~ 3h  
+:boat: 8NM ~ 2h  
+**Ny-Alesund** :swimmer: :bath: :anchor:  
+
+After coming back from the north, we will initially pass Ny-Alesund to explore the interior of the fjord. 
+Close to the front of the glacier, we can anchor and explore a small island.
+
+Afterwards, we will stop for the night in Ny-Alesund. Once more, we will also have the occasion to swim in the sea but 
+also take a shower afterwards.
 
 ## Day 11
 _Thursday 25/07/2024_    
-:boat: 0NM ~ 0h  
+:boat: 35NM ~ 0h  
+**Kaffiøyra** :canoe: :hut:
+
+After sailing back from Ny-Alesund, we will stop for evening coffee at a small research station called Kaffiøyra. 
+Here, we can see what more traditional, smaller stations look like. 
+Hopefully, the students and scientists living there will find some time to tell us about how they live and work.
 
 ## Day 12
 _Friday 26/07/2024_  
-**Kaffiøyra** :canoe: :hut:  
-:boat: 0NM ~ 0h  
+:boat: 70NM ~ 18h  
+
+This is a day when we all turn into true sailors as we will spend the entire day sailing back.
+However, between the watches, there will still be plenty of time for resting and connecting with others.
 
 ## Day 13
 _Saturday 27/07/2024_   
-**Longyearbyen** :anchor:   
-:boat: 0NM ~ 0h  
+**Longyearbyen** :satellite: :swimmer: :bath: :anchor:  
+:walking: 21km ~ 8h
+
+This day, we can spend exploring the surroundings of Longyearbyen. We can hike up the mountain above the town, visiting 
+the satellite antennas installed there. On the way back, we will pass by the Global Seed Vault. 
+We can take a detour and also go for the last swim in the sea at the campsite, where we can also receive a certificate proving we did it.
 
 ## Day 14
 _Sunday 28/07/2024_   
-**Longyearbyen** :walking: :lotus_position: :anchor:  
+**Longyearbyen** :lotus_position: :bath: :anchor:  
+
+This is really the last day of our trip. We will take more time to reflect on our journey. 
+For the last sharing circle we can go into local multi-denominational church.
+There will also be plenty of time for relaxing, buying some presents, and packing.
 
 ## Day 15
 _Monday 29/07/2024_  
-**Longyearbyen** :broom: :flight_departure:  
+**Longyearbyen** :broom: :fuelpump: :flight_departure:  
+
+On the last day, we need to clean the yacht and fill up the diesel.
+We should be leaving the boat around noon.
