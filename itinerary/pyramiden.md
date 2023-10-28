@@ -50,7 +50,7 @@
 Anchoring in Möllerhamna. From there we could try to walk to the front of the glacier.
 Alternativlly we can anchor in Signehamna and sail to the front of the glacier.
 
-[Map :compass:](https://toposvalbard.npolar.no/?lat=79.29849&long=11.90468&zoom=7&layer=map)
+:compass: [Map](https://toposvalbard.npolar.no/?lat=79.29849&long=11.90468&zoom=7&layer=map){:target="_blank"}
 
 ### Day 11
 
