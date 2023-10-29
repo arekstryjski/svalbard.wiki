@@ -10,6 +10,8 @@ There's also relatively minimal sailing, making it the easiest route.
 _Monday 15/07/2024_  
 **Longyearbyen** :flight_arrival: :lotus_position: :anchor:
 
+![pacific-star](https://github.com/arekstryjski/svalbard/assets/1238075/a1175692-3cd5-419c-95cc-a20a6c7fa91c)
+
 If you didn't opt to come a few days earlier to Svalbard and acclimatize, this is the last day to come to Longyearbyen.
 We will board the yacht in the early afternoon. After unpacking in the cabins, we will gather for the first time together 
 to set our intention for the trip.
@@ -62,7 +64,11 @@ _Friday 19/07/2024_
 **Borebukta** :seal: :ice_cube:  
 :boat: 55NM ~ 14h  
 
+![borebokta](https://github.com/arekstryjski/svalbard/assets/1238075/26e7e7a8-f5a6-4f6e-a437-3649892acf4a)
+
 Borebukta 16
+
+![borebokta-ice](https://github.com/arekstryjski/svalbard/assets/1238075/fd722b3a-7220-44b5-84ce-9efe56596099)
 
 ## Day 6
 _Saturday 20/07/2024_  
