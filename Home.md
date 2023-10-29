@@ -19,6 +19,8 @@ The final decision will be made in Longyearbyen and may still be modified depend
 ## Booking
 [Cost and Booking](booking)
 
+![zaloga-slonce](https://github.com/arekstryjski/svalbard/assets/1238075/80fec40e-0a25-42d1-9fe2-bbc98ba54eb8)
+
 ## Frequently Asked Questions
 
 * [Travel](faq/travel)
@@ -29,7 +31,6 @@ The final decision will be made in Longyearbyen and may still be modified depend
 
 * [Links](links)
 
-![zaloga-slonce](https://github.com/arekstryjski/svalbard/assets/1238075/80fec40e-0a25-42d1-9fe2-bbc98ba54eb8)
 
 
 

@@ -70,7 +70,8 @@ _Friday 19/07/2024_
 
 ![borebukta-ice](https://lh3.googleusercontent.com/pw/ADCreHer8NILQyXAujTfrR7smyEszTIEkB_aKVwVNN9hFILzPGm2-sQL2tNGrc5Aa4KNs2CY-AQFUzeNo-hQpwAAV2si3_YF1DnCSbxwR9tgbmb4FnieC208i0G-J5SCsb_TP44eoHJP65s-pCNRibj4q3-xeQ=w1757-h1323-s-no-gm?authuser=0)
 
-Borebukta 16
+We should arravie in Borebukta in afternoon. Here we should be able to sail close to the front of the glacier.
+There is also chance to spot walruses here.
 
 ## Day 6
 _Saturday 20/07/2024_  
@@ -80,7 +81,8 @@ _Saturday 20/07/2024_
 
 ![poolepynten](https://lh3.googleusercontent.com/pw/ADCreHcSbwep0dejUZ2u04D9GHaQ-xmX-5LviPtxLuAGz7Qn8i168XNbs2_YkdWvnjHhbFwHvm1LCXURzX00AiO7qaCiPvFrfLjS7CbQMWeScGIoJiwopbM3azhPcdr3Td9EuZ59jv1tYp6ix-LObX1v70ohmw=w1757-h1323-s-no-gm?authuser=0)
 
-Morning
+We should arrive at Poolepynten in the morning. It is a small peninsula famous for its large walrus colony which can always be spotted here.
+We will have plenty of time to observe these magnificent sea creatures.
 
 ## Day 7
 _Sunday 21/07/2024_  
@@ -89,8 +91,16 @@ _Sunday 21/07/2024_
 
 ![Ny-Alesund-train](https://lh3.googleusercontent.com/pw/ADCreHfkyzjbABFed6ktkyMD1egPLyJbM2JT-UTFvAXF-BTdvtaUM1FPoZdy3JyUjqD7Epsyh3DS7v_yt4aXtpOInfd0vX8OaGTV9nX_PGDx1lfccHzWJOX41R1Bt15j1Oy737MyfP7lCaZjOIQXhZENNSM77Q=w1757-h1323-s-no-gm?authuser=0)
 
-arraving at night sleeping
-zwiedzanie
+We should arrive here during the night, which will first give us an opportunity to rest.
+We are staying the whole day, so we will have plenty of time to explore.
+
+The place started as a coal mine which was closed after big explosions in the 1950s and 1960s.
+It was also a starting point for zeppelin Arctic expeditions - the large docking mast is still standing here.
+Today, it is the biggest international research station with scientists from all around the world.
+Along with Hornsund, it is one of the two remaining year-round stations left in Svalbard.
+
+There are two small museums here for people interested in the history of Svalbard, and also a gift shop.
+The place is also very good for an Arctic sea swimming session for those interested in this way to focus consciousness.
 
 ## Day 8
 _Monday 22/07/2024_    
@@ -100,6 +110,11 @@ _Monday 22/07/2024_
 :boat: 25NM ~ 6h  
 
 ![Ny-London-stove](https://lh3.googleusercontent.com/pw/ADCreHeEUb6SsmxhSKuAgqnVY3umGAcfGQyUoTZOEEsKL02FezYovcZUHHQYVp5UtykbUeyPcnKbuvLaUNZpUd3DBs2YhJTRHo8ftthhA3FHJuU7gWkxTr8UvceFa7W8L-DbSp7qDiqL64smWH5Mrwi_16wxoA=w1757-h1323-s-no-gm?authuser=0)
+
+New London was a short-lived English enterprise in Svalbard. It was planned to mine marble here.
+Unfortunately, the investors found out that it wasn't withstanding the long sea journey after a few of the first deliveries, and the project was abandoned.
+
+This place, now very quiet, where nature has reclaimed human endeavors, should be a good spot for reflection and a sharing circle.
 
 ## Day 9
 _Tuesday 23/07/2024_  
