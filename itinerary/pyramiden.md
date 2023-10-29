@@ -8,8 +8,9 @@ There's also relatively minimal sailing, making it the easiest route.
 
 ## Day 1 
 _Monday 15/07/2024_  
-**Longyearbyen** :flight_arrival: :lotus_position: :anchor:
-![Longyearbyen-all](https://lh3.googleusercontent.com/pw/ADCreHdfFtguBwto47T55BsUAq2667pkQq6uUbDk1LmRYcTDdDvgyxATSNcqb6-symx1eDu-6yVelOobX-P0EA5KQeHCoMvkGkaC5KStQsi2WmBEdtgtIXzyUVT_a1-Px9gIClp8IdrREObcZuAZI3Fv2Zm0dM6gKeI9tGOHa3JcZp7dqOme3MsFI6yEoI2FYzfSm8ECXAu9Wa7uG5dbEEBqSj6J7xGtRUVEV1jjIDBdV_K7Rx1i4enlREJkXxiJS21ZfwcFZbzYLtb1btGELjrfTesGcqKUqPMzWpZe4qK3KFpI_ShpKFkyMsamxu4Fa1R-8xNZ227_Im-h4lDMAU3wWI1k-FfPV3ugAPwKz8qUrvNeE1tfH7DoArTWi-phyHwGTyVurxl02V48syWCnGZtxCVS2rdyqvXUGXVhBbs0G3ekXwE1sYqH4lq4aXyfXNk74iA8iZduSviLmpJqtf6YN8P8PdN9-PJITGl_Z9oallj0-vgxeBsT8kGZyZU615Jtei0GVxxG3K_-OxF1VptcZdzFYGsNC_0D-Gb-41abjDMlNKmXrXsyZUVy7DWmt2GBzUXeV_MctZjXSEp04a7wwm-v-o9PHmyXe8pDVj3yHjUjMtkCkpX0X31dEZn0_5rkCrubbeOmv1LtGK-AquDMt4ZEfIdQSX9TVtGd8Zq97xQVO5VmCD82P-PKyAYlZvutA8eWnCb3M9LILJqV811yTaRDsJW709L5snz8w7RjoZwjmce25KZvW1lHaQwpHAxMzTiDGEsIgiyO_REuJJ2kaM6eX5qeSrYehVT3GaX5F3PqTYstSgu_DKMiHp5OGlFJdXmo2IUkWqjvAAA2ZmQTg4dV5QrU8XTVCIXkuOyRoQ0Olge0IE5RDYrb2SGlBGEgnmY5XdfwrZmMMeTmggHl-FI=w1757-h1323-s-no-gm?authuser=0)
+**Longyearbyen** :flight_arrival: :lotus_position: :anchor:  
+
+![Longyearbyen-all](https://lh3.googleusercontent.com/pw/ADCreHfJYtaBxauloluszhLuw6yj2AORtaBwU3AIJ8z30_sOiqSS8RqENwFtKIpu0z3uGLiJJbUmrv8TdrGGgmVL60_pJcI5XkLbTe1mW3HlU1AiRRYQILpbcJ3e6T0KZ6OJBTKDT8fuz5ouyPjnWC_klaWOYg=w1757-h1323-s-no-gm?authuser=0)
 
 If you didn't opt to come a few days earlier to Svalbard and acclimatize, this is the last day to come to Longyearbyen.
 We will board the yacht in the early afternoon. After unpacking in the cabins, we will gather for the first time together 
