@@ -64,11 +64,12 @@ _Friday 19/07/2024_
 **Borebukta** :seal: :ice_cube:  
 :boat: 55NM ~ 14h  
 
-![borebokta](https://github.com/arekstryjski/svalbard/assets/1238075/26e7e7a8-f5a6-4f6e-a437-3649892acf4a)
+![borebukta](https://github.com/arekstryjski/svalbard/assets/1238075/26e7e7a8-f5a6-4f6e-a437-3649892acf4a)
 
 Borebukta 16
 
-![borebokta-ice](https://github.com/arekstryjski/svalbard/assets/1238075/fd722b3a-7220-44b5-84ce-9efe56596099)
+![borebukta-ice](https://github.com/arekstryjski/svalbard/assets/1238075/fd722b3a-7220-44b5-84ce-9efe56596099)
+![borebukta-ice](https://lh3.googleusercontent.com/pw/ADCreHer8NILQyXAujTfrR7smyEszTIEkB_aKVwVNN9hFILzPGm2-sQL2tNGrc5Aa4KNs2CY-AQFUzeNo-hQpwAAV2si3_YF1DnCSbxwR9tgbmb4FnieC208i0G-J5SCsb_TP44eoHJP65s-pCNRibj4q3-xeQ=w1757-h1323-s-no-gm?authuser=0)
 
 ## Day 6
 _Saturday 20/07/2024_  
