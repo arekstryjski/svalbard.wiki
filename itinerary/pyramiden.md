@@ -33,6 +33,8 @@ _Wednesday 17/07/2024_
 **Pyramiden** :hammer_and_pick: :lotus_position: :anchor:  
 :walking: 15km ~ 6h
 
+![pyramiden](https://github.com/arekstryjski/svalbard/assets/1238075/213e78b0-9b61-4c92-aa84-12c51265dbf5)
+
 We should arrive there early in the morning, which will give us a lot of time to see the sights.
 We may choose to have a guided tour inside the abandoned buildings of the Russian coal town.
 The trip to the top of the "pyramid", where the entrance to the coal mine was situated, is a must.
