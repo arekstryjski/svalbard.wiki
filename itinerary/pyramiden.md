@@ -3,12 +3,12 @@
 This is our base route. We'll always be in a covered area (within the fjords), and all places we visit are typically ice-free in the summer. 
 There's also relatively minimal sailing, making it the easiest route.
 
-:compass: **[See on Map](https://en.mapy.cz/s/jokuheboru)**   
-`[to open in new tab click with CTRL pressed]`
+:compass: **[See on Map](https://en.mapy.cz/s/jokuheboru)**  
 
 ## Day 1 
 _Monday 15/07/2024_  
-**Longyearbyen** :flight_arrival: :lotus_position: :anchor:  
+**Longyearbyen** :shower:  
+:anchor: 24h  
 
 ![Longyearbyen-all](https://lh3.googleusercontent.com/pw/ADCreHfJYtaBxauloluszhLuw6yj2AORtaBwU3AIJ8z30_sOiqSS8RqENwFtKIpu0z3uGLiJJbUmrv8TdrGGgmVL60_pJcI5XkLbTe1mW3HlU1AiRRYQILpbcJ3e6T0KZ6OJBTKDT8fuz5ouyPjnWC_klaWOYg=w1757-h1323-s-no-gm?authuser=0)
 
@@ -18,9 +18,10 @@ to set our intention for the trip.
 Some of us may want to still go to the city at night, while others may choose to rest on the yacht.
 
 ## Day 2
-_Tuesday 16/07/2024_  
-**Longyearbyen** :fire_extinguisher: :shopping_cart: :bath:  
-:boat: 32NM ~ 7h
+_Tuesday 16/07/2024_   
+**Longyearbyen** :shower:   
+:anchor: 18h   
+:boat: 32NM ~ 7h  
 
 ![pacific-star](https://lh3.googleusercontent.com/pw/ADCreHdGWvPhg86Bd49IWWXGojgsVMq827R6PD838tNaoEWfjONJQttpvdwqyWeqIE2-zNohf-PRpcg6z5oBfre4EQC2VFx7wUQhratJdRLl87HdTWNxPuT75xSoTTNEB6CK1Tqk5NxGzcrVv__Sm2w3QvFFnw=w1764-h1323-s-no-gm?authuser=0)
 
@@ -30,9 +31,10 @@ and prepare for the voyage.
 We will divide ourselves into watches and start our first "night sailing".
 
 ## Day 3
-_Wednesday 17/07/2024_  
-**Pyramiden** :hammer_and_pick: :lotus_position: :anchor:  
-:walking: 15km ~ 6h
+_Wednesday 17/07/2024_   
+**Pyramiden**   
+:anchor: 24h  
+:walking: 15km ~ 6h  
 
 ![pyramiden](https://github.com/arekstryjski/svalbard/assets/1238075/213e78b0-9b61-4c92-aa84-12c51265dbf5)
 
@@ -46,11 +48,10 @@ Somewhere on the way, we will have time to sit, reflect, and also share our feel
 
 ## Day 4
 _Thursday 18/07/2024_  
-**Petuniabukta** :canoe: :hut:  
-:walking: 3km ~ 1h  
-**Adolfbukta** :ice_cube: :whale:  
-**Skansbukta** :canoe: :hut: :lotus_position: :anchor:  
-:boat: 26NM ~ 7h  
+**Petuniabukta**, **Adolfbukta**, **Skansbukta**   
+:walking: 3km ~ 1h   
+:boat: 26NM ~ 7h    
+:anchor: 8h  
 
 The next day, we start sailing early in the morning but will anchor later just around the corner in Petuniabukta.
 Here, we will visit one of the smallest scientific stations, which will be our first, and see some older constructions.
@@ -65,8 +66,8 @@ Here, we will be able to relax and share our experiences so far.
 ## Day 5
 _Friday 19/07/2024_  
 :boat: 30NM ~ 7h  
-**Borebukta** :seal: :ice_cube:  
-:boat: 55NM ~ 14h
+**Borebukta**   
+:boat: 55NM ~ 14h  
 
 ![borebukta-ice](https://lh3.googleusercontent.com/pw/ADCreHer8NILQyXAujTfrR7smyEszTIEkB_aKVwVNN9hFILzPGm2-sQL2tNGrc5Aa4KNs2CY-AQFUzeNo-hQpwAAV2si3_YF1DnCSbxwR9tgbmb4FnieC208i0G-J5SCsb_TP44eoHJP65s-pCNRibj4q3-xeQ=w1757-h1323-s-no-gm?authuser=0)
 
@@ -74,10 +75,10 @@ We should arravie in Borebukta in afternoon. Here we should be able to sail clos
 There is also chance to spot walruses here.
 
 ## Day 6
-_Saturday 20/07/2024_  
-**Poolepynten** :canoe: :seal:  
-:walking: 7km ~ 3h  
-:boat: 47NM ~ 11h  
+_Saturday 20/07/2024_   
+**Poolepynten**   
+:walking: 7km ~ 3h   
+:boat: 47NM ~ 11h   
 
 ![poolepynten](https://lh3.googleusercontent.com/pw/ADCreHcSbwep0dejUZ2u04D9GHaQ-xmX-5LviPtxLuAGz7Qn8i168XNbs2_YkdWvnjHhbFwHvm1LCXURzX00AiO7qaCiPvFrfLjS7CbQMWeScGIoJiwopbM3azhPcdr3Td9EuZ59jv1tYp6ix-LObX1v70ohmw=w1757-h1323-s-no-gm?authuser=0)
 
@@ -85,9 +86,10 @@ We should arrive at Poolepynten in the morning. It is a small peninsula famous f
 We will have plenty of time to observe these magnificent sea creatures.
 
 ## Day 7
-_Sunday 21/07/2024_  
-**Ny-Alesund** :hammer_and_pick: :satellite: :swimmer: :lotus_position: :bath: :anchor:  
-:walking: 10km ~ 4h  
+_Sunday 21/07/2024_   
+**Ny-Alesund**   
+:walking: 10km ~ 4h   
+:anchor: 24h  
 
 ![Ny-Alesund-train](https://lh3.googleusercontent.com/pw/ADCreHfkyzjbABFed6ktkyMD1egPLyJbM2JT-UTFvAXF-BTdvtaUM1FPoZdy3JyUjqD7Epsyh3DS7v_yt4aXtpOInfd0vX8OaGTV9nX_PGDx1lfccHzWJOX41R1Bt15j1Oy737MyfP7lCaZjOIQXhZENNSM77Q=w1757-h1323-s-no-gm?authuser=0)
 
@@ -104,7 +106,7 @@ The place is also very good for an Arctic sea swimming session for those interes
 
 ## Day 8
 _Monday 22/07/2024_    
-**Ny-London** :canoe: :hammer_and_pick:  
+**Ny-London**  
 :boat: 2.5NM ~ 0:30h  
 :walking: 3km ~ 2h  
 :boat: 25NM ~ 6h  
@@ -118,8 +120,9 @@ This place, now very quiet, where nature has reclaimed human endeavors, should b
 
 ## Day 9
 _Tuesday 23/07/2024_  
-**Krossfjorden** :anchor: :ice_cube: :lotus_position:  
-:walking: 15km ~ 8h  
+**Krossfjorden**   
+:walking: 15km ~ 8h   
+:anchor: 8h   
 
 ![Krossfjorden](https://lh3.googleusercontent.com/pw/ADCreHfsZ1aDgqPqktiHDb4VKQzUrShAg3-C6N04RX35lwlKC13tS3l-IH4IKc9tfNU8srFXiWPr0Mr8f0LMHACQeHSCbPebwy44BzlPeed2qAlFSZhgetVi_OMRiW7feAHjfLfKaVPmKXSW4NV84hdtDesOCg=w1757-h1323-s-no-gm?authuser=0)
 
@@ -128,12 +131,12 @@ From there, we can explore the land and try to walk to the front of the glacier.
 Close to the glacier, we will stop for a meditation.
 
 ## Day 10
-_Wednesday 24/07/2024_  
-:boat: 30NM ~ 8h  
-**Raudvika** :canoe:  
-:walking: 9km ~ 3h  
-:boat: 8NM ~ 2h  
-**Ny-Alesund** :swimmer: :bath: :anchor:  
+_Wednesday 24/07/2024_   
+**Raudvika**, **Ny-Alesund** :shower:   
+:boat: 30NM ~ 8h   
+:walking: 9km ~ 3h   
+:boat: 8NM ~ 2h   
+:anchor: 8h  
 
 ![Ny-Alesund-port](https://lh3.googleusercontent.com/pw/ADCreHdQiGMrAkjGpmt9nQxHVzWaHihrC0aS4MzI_ojKp-bL2RtNobbZxehdCrUJwxP9QQj3gALTuTcWo4459u5vyZMYBJj_K0EaU7KaJVPiaBEXVvRGy_T0imaGrB86SI5RocEEN95TymUt9clHAZIG8pwemA=w1757-h1323-s-no-gm?authuser=0)
 
@@ -144,9 +147,9 @@ Afterwards, we will stop for the night in Ny-Alesund. Once more, we will also ha
 also take a shower afterwards.
 
 ## Day 11
-_Thursday 25/07/2024_    
+_Thursday 25/07/2024_   
+**Kaffiøyra**  
 :boat: 35NM ~ 0h  
-**Kaffiøyra** :canoe: :hut:
 
 ![Kaffiøyra](https://lh3.googleusercontent.com/pw/ADCreHfKDI-hQl-vfHr1SWbErV4SiKAxwbXqnbQjSLDFrSsf_BHgxL9kK64EtGIXRmH35RooIaUPZtbREHz8C-V1lZTO5jwHgPg4Agh1pk41v0BWJfRfOoudE6Eb18zlaZeEUFmAHWxXMub8CQxGPt5XaaV1Jw=w1757-h1323-s-no-gm?authuser=0)
 
@@ -165,8 +168,9 @@ However, between the watches, there will still be plenty of time for resting and
 
 ## Day 13
 _Saturday 27/07/2024_   
-**Longyearbyen** :satellite: :swimmer: :bath: :anchor:  
-:walking: 21km ~ 8h
+**Longyearbyen** :shower:  
+:walking: 21km ~ 8h   
+:anchor: 24h  
 
 ![longyear-up](https://github.com/arekstryjski/svalbard/assets/1238075/45488fe3-3acc-4d81-92da-41fbe3cfd172)
 
@@ -176,7 +180,8 @@ We can take a detour and also go for the last swim in the sea at the campsite, w
 
 ## Day 14
 _Sunday 28/07/2024_   
-**Longyearbyen** :lotus_position: :bath: :anchor:  
+**Longyearbyen** :shower:     
+:anchor: 24h  
 
 ![Longyearbyen-church](https://github.com/arekstryjski/svalbard/assets/1238075/cb128b49-42b1-40b0-bd9b-e7930377aa1b)
 
@@ -186,7 +191,8 @@ There will also be plenty of time for relaxing, buying some presents, and packin
 
 ## Day 15
 _Monday 29/07/2024_  
-**Longyearbyen** :broom: :fuelpump: :flight_departure:  
+**Longyearbyen**   
+:broom: 2~3h  
 
 ![Longyearbyen-night](https://github.com/arekstryjski/svalbard/assets/1238075/5832ef04-e3cf-47ab-a36a-a3d9b35df6e3)
 

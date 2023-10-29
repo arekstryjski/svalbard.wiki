@@ -1,4 +1,19 @@
-# Welcome to the Svalbard Wiki!
+# Sail & Share Svalbard 2024 
+
+How many times have you wished you had more time? You hoped the day would not end, and the night would never come.  
+**Welcome to the Arctic summer!** 
+
+It's often said that a yacht is the slowest way to travel, taking you from point A back to point A.
+But we will not worry. This isn't a journey to catch up on everything you've missed out on in your daily life.
+It's not even about boosting your Instagram ratings (though that'll likely happen if you snap any photos there).   
+It's a time to unwind, find space for yourself, and share this adventure with fellow travelers.
+
+Join us in exploring a simpler way of living – a period where rushing isn't necessary.
+Where time stretches and melds into one continuous, unending day.
+
+_As matter of fact as we_ will _discover on the_ yacht.  
+_Tomorrow never happens, man. It's all the same_ joyful _day, man._ :smile:
+
 
 ## 2024 Itinerary
 Routs for **15/07 - 29/07/2024** trip.
