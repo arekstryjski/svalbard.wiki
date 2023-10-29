@@ -4,7 +4,7 @@ How many times have you wished you had more time? You hoped the day would not en
 **Welcome to the Arctic summer!** 
 
 It's often said that a yacht is the slowest way to travel, taking you from point A back to point A.
-But we will not worry. This isn't a journey to catch up on everything you've missed out on in your daily life.
+This isn't a journey to catch up on everything you've missed out on in your daily life.
 It's not even about boosting your Instagram ratings (though that'll likely happen if you snap any photos there).   
 It's a time to unwind, find space for yourself, and share this adventure with fellow travelers.
 

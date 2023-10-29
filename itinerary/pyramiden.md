@@ -64,10 +64,9 @@ From there, we will sail to Skansbukta with the remains of the old gypsum mine.
 Here, we will be able to relax and share our experiences so far.
 
 ## Day 5
-_Friday 19/07/2024_  
-:boat: 30NM ~ 7h  
+_Friday 19/07/2024_ 
 **Borebukta**   
-:boat: 55NM ~ 14h  
+:boat: 85NM ~ 21h  
 
 ![borebukta-ice](https://lh3.googleusercontent.com/pw/ADCreHer8NILQyXAujTfrR7smyEszTIEkB_aKVwVNN9hFILzPGm2-sQL2tNGrc5Aa4KNs2CY-AQFUzeNo-hQpwAAV2si3_YF1DnCSbxwR9tgbmb4FnieC208i0G-J5SCsb_TP44eoHJP65s-pCNRibj4q3-xeQ=w1757-h1323-s-no-gm?authuser=0)
 
@@ -87,7 +86,7 @@ We will have plenty of time to observe these magnificent sea creatures.
 
 ## Day 7
 _Sunday 21/07/2024_   
-**Ny-Alesund**   
+**Ny-Alesund** :shower:   
 :walking: 10km ~ 4h   
 :anchor: 24h  
 
@@ -107,9 +106,8 @@ The place is also very good for an Arctic sea swimming session for those interes
 ## Day 8
 _Monday 22/07/2024_    
 **Ny-London**  
-:boat: 2.5NM ~ 0:30h  
 :walking: 3km ~ 2h  
-:boat: 25NM ~ 6h  
+:boat: 30NM ~ 7h  
 
 ![Ny-London-stove](https://lh3.googleusercontent.com/pw/ADCreHeEUb6SsmxhSKuAgqnVY3umGAcfGQyUoTZOEEsKL02FezYovcZUHHQYVp5UtykbUeyPcnKbuvLaUNZpUd3DBs2YhJTRHo8ftthhA3FHJuU7gWkxTr8UvceFa7W8L-DbSp7qDiqL64smWH5Mrwi_16wxoA=w1757-h1323-s-no-gm?authuser=0)
 
@@ -132,10 +130,9 @@ Close to the glacier, we will stop for a meditation.
 
 ## Day 10
 _Wednesday 24/07/2024_   
-**Raudvika**, **Ny-Alesund** :shower:   
-:boat: 30NM ~ 8h   
+**Raudvika**, **Ny-Alesund** :shower: 
 :walking: 9km ~ 3h   
-:boat: 8NM ~ 2h   
+:boat: 40NM ~ 10h   
 :anchor: 8h  
 
 ![Ny-Alesund-port](https://lh3.googleusercontent.com/pw/ADCreHdQiGMrAkjGpmt9nQxHVzWaHihrC0aS4MzI_ojKp-bL2RtNobbZxehdCrUJwxP9QQj3gALTuTcWo4459u5vyZMYBJj_K0EaU7KaJVPiaBEXVvRGy_T0imaGrB86SI5RocEEN95TymUt9clHAZIG8pwemA=w1757-h1323-s-no-gm?authuser=0)
@@ -149,7 +146,7 @@ also take a shower afterwards.
 ## Day 11
 _Thursday 25/07/2024_   
 **Kaffiøyra**  
-:boat: 35NM ~ 0h  
+:boat: 35NM ~ 8h  
 
 ![Kaffiøyra](https://lh3.googleusercontent.com/pw/ADCreHfKDI-hQl-vfHr1SWbErV4SiKAxwbXqnbQjSLDFrSsf_BHgxL9kK64EtGIXRmH35RooIaUPZtbREHz8C-V1lZTO5jwHgPg4Agh1pk41v0BWJfRfOoudE6Eb18zlaZeEUFmAHWxXMub8CQxGPt5XaaV1Jw=w1757-h1323-s-no-gm?authuser=0)
 
