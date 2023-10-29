@@ -163,6 +163,7 @@ We can take a detour and also go for the last swim in the sea at the campsite, w
 _Sunday 28/07/2024_   
 **Longyearbyen** :lotus_position: :bath: :anchor:  
 
+![Longyearbyen-church](https://github.com/arekstryjski/svalbard/assets/1238075/cb128b49-42b1-40b0-bd9b-e7930377aa1b)
 
 This is really the last day of our trip. We will take more time to reflect on our journey. 
 For the last sharing circle we can go into local multi-denominational church.
@@ -172,6 +173,7 @@ There will also be plenty of time for relaxing, buying some presents, and packin
 _Monday 29/07/2024_  
 **Longyearbyen** :broom: :fuelpump: :flight_departure:  
 
+![Longyearbyen-night](https://github.com/arekstryjski/svalbard/assets/1238075/5832ef04-e3cf-47ab-a36a-a3d9b35df6e3)
 
 On the last day, we need to clean the yacht and fill up the diesel.
 We should be leaving the boat around noon.
