@@ -130,7 +130,7 @@ Close to the glacier, we will stop for a meditation.
 
 ## Day 10
 _Wednesday 24/07/2024_   
-**Raudvika**, **Ny-Alesund** :shower: 
+**Raudvika**, **Ny-Alesund** :shower:  
 :walking: 9km ~ 3h   
 :boat: 40NM ~ 10h   
 :anchor: 8h  

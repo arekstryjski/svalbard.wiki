@@ -1,4 +1,4 @@
-# Sail & Share Svalbard 2024 
+# Sail & Share - Svalbard 2024 
 
 How many times have you wished you had more time? You hoped the day would not end, and the night would never come.  
 **Welcome to the Arctic summer!** 
@@ -12,11 +12,12 @@ Join us in exploring a simpler way of living – a period where rushing isn't ne
 Where time stretches and melds into one continuous, unending day.
 
 _As matter of fact as we_ will _discover on the_ yacht.  
-_Tomorrow never happens, man. It's all the same_ joyful _day, man._ :smile:
+_Tomorrow never happens, man.  
+It's all the same_ joyful _day, man._ :smile:  
 
 
-## 2024 Itinerary
-Routs for **15/07 - 29/07/2024** trip.
+## Itinerary
+The trip will take a place between  **15/07/2024** and **29/07/2024**.
 
 ![svalbard](https://github.com/arekstryjski/svalbard/assets/1238075/18b6257a-91c0-4229-82a0-bb365041819a)
 
@@ -26,10 +27,18 @@ Here I present some alternative propositions for routes we may take. They are he
 
 The final decision will be made in Longyearbyen and may still be modified depending on local conditions.
 
-* [Pyramiden, Ny-Alesund](pyramiden)
-* [Ny-Alesund, Virgohamna](virgohamna)
-* [Ny-Alesund, Virgohamna, Kinnvika](kinnvika)
-* [Bellsund, Hornsund](hornsund)
+* [Pyramiden, Ny-Alesund](pyramiden)  
+  :boat: 365NM ~ 89h; :walking: 83km ~ 25h;  :anchor: 9x
+
+* [Ny-Alesund, Virgohamna](virgohamna)  
+  :boat: ?NM ~ ?h; :walking: ?km ~ ?h;  :anchor: ?x
+
+* [Ny-Alesund, Virgohamna, Kinnvika](kinnvika)  
+  :boat: ?NM ~ ?h; :walking: ?km ~ ?h;  :anchor: ?x
+
+* [Bellsund, Hornsund](hornsund)  
+  :boat: ?NM ~ ?h; :walking: ?km ~ ?h;  :anchor: ?x
+
 
 ## Booking
 [Cost and Booking](booking)
